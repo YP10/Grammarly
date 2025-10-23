@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Grammarly But Better",
+  "description": "Accept All Revisions",
+  "version": "1.0",
+
+
+
+  
+  "icons":{
+    "16":"Images/Icon-16.png",
+    "32":"Images/Icon-32.png",
+    "48":"Images/Icon-48.png",
+    "128":"Images/Icon-128.png"
+  },
+  "content_scripts":[
+    {
+      "matches": ["*://app.grammarly.com/*"],
+      "js":["add_button.js"],
+      "css":["button-style.css"],
+      "run_at":"document_idle"
+    }
+  ]
+  
+
+  
+}
